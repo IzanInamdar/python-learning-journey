@@ -35,10 +35,34 @@ while (i !=n):
     sum += i 
     i = i + 1 
 
-print(sum)"""
+print(sum)
 m = int(input('enter the numbers'))
 factorial = 1
 for i in range(2,m+1,1):
     factorial = i * factorial 
 print(factorial)
         
+#chatgpt
+
+numbers = [1, 4, 9, 16, 25, 36, 49, 64, 81, 100]
+i = 0 
+while i!= len(numbers):
+    print(numbers[i]
+    i = i + 1
+for i in range(1,101,1):
+    if (i%3==0):
+        continue
+    print(i)
+"""
+n = int(input('enter the number'))
+sum = 0 
+count = 0 
+factorial = 1 
+for i in range (1,n+1,1):
+    print(i)
+    sum = sum + i
+    factorial = factorial * i 
+    if (i%2==0):
+        count = count + 1 
+
+print(sum ,'\n' ,factorial ,'\n',count)

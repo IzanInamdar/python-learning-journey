@@ -7,4 +7,4 @@ Welcome! This repository contains my Python practice scripts, notes, and coding 
 • Basics: Variables, data types, and operators.
 • Control Flow: if/else statements, for loops, and while loops.
 • Data Structures: Lists, tuples, dictionaries, and sets.
-• Functions: Writing reusable code blocks.
+• Functions: Writing reusable,recursion  
